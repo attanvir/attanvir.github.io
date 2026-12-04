@@ -57,7 +57,7 @@
 Заказы и вопросы приходят в личный Telegram из `telegramChat` в `SITE` (`data/books.js`):
 
 ```js
-telegramChat: "https://t.me/solih34",
+telegramChat: "https://t.me/at4tanvir",
 ```
 
 Чтобы принимать заказы в другой аккаунт, поменяйте ссылку здесь и запустите `node scripts/build-seo.mjs`,

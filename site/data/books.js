@@ -23,7 +23,7 @@
 window.SITE = {
   name: "Ат-Танвир",
   telegram: "https://t.me/prosveshcheniye76", // канал
-  telegramChat: "https://t.me/solih34", // сюда приходят заказы и вопросы покупателей
+  telegramChat: "https://t.me/at4tanvir", // сюда приходят заказы и вопросы покупателей
 };
 
 window.BOOKS = [
