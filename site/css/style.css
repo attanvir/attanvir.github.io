@@ -296,7 +296,7 @@ button { font: inherit; }
 .hero__photo { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
 .hero__photo::before {
   content: ""; position: absolute; top: 0; left: 0; right: 0; aspect-ratio: 1100 / 1340;
-  background: url("../img/hero-book.jpg") center / cover no-repeat;   /* телефон: фото во всю ширину, название книги целиком наверху */
+  background: url("../img/hero-book.webp") center / cover no-repeat;   /* телефон: фото во всю ширину, название книги целиком наверху */
   -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
           mask-image: linear-gradient(180deg, #000 62%, transparent 100%);   /* низ фото тает в бордовый, без резкой границы */
   transform: translate3d(0, var(--parallax, 0px), 0);

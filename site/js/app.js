@@ -599,7 +599,7 @@
 
     var root = el("div", "vt"), shape = el("div", "vt__shape"), title = el("div", "vt__title");
     var word = el("span", "vt__word"), orn = el("img", "vt__orn");
-    orn.src = "img/divider.png"; orn.alt = ""; orn.width = 2040; orn.height = 180;
+    orn.src = "img/divider.webp"; orn.alt = ""; orn.width = 720; orn.height = 64;
     title.append(word, orn);
     root.append(shape, title);
     root.hidden = true;

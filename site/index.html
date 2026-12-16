@@ -111,6 +111,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="img/hero-book.webp" as="image" type="image/webp">
   <link rel="preload" href="fonts/Manrope-normal-400-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/BebasNeue-Bold.woff" as="font" type="font/woff" crossorigin>
   <!-- Флаг для CSS: скрипт есть, элементы можно прятать до появления на экране -->
@@ -122,7 +123,7 @@
 <header class="header" id="top">
   <div class="container header__inner">
     <a class="brand" href="#top" aria-label="Ат-Танвир — на главную">
-      <img class="brand__mark" src="img/calligraphy.png" alt="" width="52" height="37">
+      <img class="brand__mark" src="img/logo-mark.webp" alt="" width="52" height="37">
       <span class="brand__name">Ат-Танвир</span>
     </a>
     <nav class="nav" id="siteNav" aria-label="Разделы сайта">
@@ -150,7 +151,7 @@
     <div class="hero__bg" aria-hidden="true"><div class="hero__layer"></div></div>
     <div class="container hero__inner">
       <div class="hero__art">
-        <img class="hero__calligraphy" src="img/calligraphy.png" alt="Ат-Танвир, арабская каллиграфия" width="1199" height="843">
+        <img class="hero__calligraphy" src="img/calligraphy.webp" alt="Ат-Танвир, арабская каллиграфия" width="920" height="647" fetchpriority="high">
       </div>
       <div class="hero__text">
         <h1 class="hero__title">Ат-Танвир</h1>
@@ -222,7 +223,7 @@
     <div class="container">
       <div class="section__head reveal">
         <h2 class="section__title">Каталог</h2>
-        <img class="ornament" src="img/divider.png" alt="" width="2040" height="180">
+        <img class="ornament" src="img/divider.webp" alt="" width="720" height="64">
       </div>
       <!-- Карточки книг для поисковиков. Генерируются scripts/build-seo.mjs, app.js заменяет их живым каталогом -->
       <div class="books" id="catalogGrid">
@@ -374,7 +375,7 @@
     <div class="container">
       <div class="section__head reveal">
         <h2 class="section__title">Отзывы покупателей</h2>
-        <img class="ornament" src="img/divider.png" alt="" width="2040" height="180">
+        <img class="ornament" src="img/divider.webp" alt="" width="720" height="64">
       </div>
       <div class="reviews" id="reviewsList"></div>
     </div>
@@ -395,7 +396,7 @@
 <footer class="footer">
   <div class="container footer__bottom">
     <span class="brand brand--footer">
-      <img class="brand__mark" src="img/calligraphy.png" alt="" width="52" height="37">
+      <img class="brand__mark" src="img/logo-mark.webp" alt="" width="52" height="37">
       <span class="brand__name">Ат-Танвир</span>
     </span>
     <p class="footer__copy">© <span id="year"></span> Ат-Танвир. Книжный магазин</p>

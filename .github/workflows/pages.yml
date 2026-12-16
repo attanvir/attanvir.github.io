@@ -21,6 +21,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Новые обложки уменьшаются сами: шире 640 px сайту не нужно, а тяжёлые фото тормозят первый вход
+      - name: Уменьшить картинки
+        run: |
+          pip install --quiet pillow
+          python scripts/optimize-images.py
+
       # Страницы книг и карточки каталога для поисковиков собираются из site/data/books.js
       - name: Собрать страницы книг и карточки каталога
         run: node scripts/build-seo.mjs

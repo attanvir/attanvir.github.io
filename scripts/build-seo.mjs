@@ -99,7 +99,7 @@ ${jsonLd(ld)}
 <header class="header">
   <div class="container header__inner">
     <a class="brand" href="../" aria-label="Ат-Танвир — на главную">
-      <img class="brand__mark" src="../img/calligraphy.png" alt="" width="52" height="37">
+      <img class="brand__mark" src="../img/logo-mark.webp" alt="" width="52" height="37">
       <span class="brand__name">Ат-Танвир</span>
     </a>
   </div>
@@ -132,7 +132,7 @@ ${jsonLd(ld)}
 <footer class="footer">
   <div class="container footer__bottom">
     <span class="brand brand--footer">
-      <img class="brand__mark" src="../img/calligraphy.png" alt="" width="52" height="37">
+      <img class="brand__mark" src="../img/logo-mark.webp" alt="" width="52" height="37">
       <span class="brand__name">Ат-Танвир</span>
     </span>
     <p class="footer__copy">© ${YEAR} Ат-Танвир. Книжный магазин</p>
